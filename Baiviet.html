@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vì sao giao diện tối giản luôn mang lại trải nghiệm đọc tốt hơn? — KN Blog</title>
+  <meta name="description" content="Bài viết trên KN Blog của KN về thiết kế giao diện tối giản và trải nghiệm đọc tập trung.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23FFFFFF'/%3E%3Cpath d='M16 14H33V44L61 14H80L48 48L81 86H61L37 58L33 62V86H16V14Z' fill='%23DC2626'/%3E%3Cpath d='M53 45L64 33L82 57V14H96V86H81L62 61V75L53 64V45Z' fill='%231E293B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#DC2626',
+            'primary-hover': '#B91C1C',
+            'primary-soft': '#FEF2F2',
+            main: '#1E293B',
+            muted: '#64748B',
+            bg: '#FAFAFA',
+            surface: '#FFFFFF',
+            border: '#CBD5E1',
+            'border-soft': '#E2E8F0',
+          },
+          fontFamily: {
+            heading: ['"Be Vietnam Pro"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body bg-bg text-main leading-relaxed min-h-screen flex flex-col antialiased">
+  <header class="sticky top-0 z-50 bg-surface border-y-2 border-primary">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="../file/index.html" class="inline-flex items-center gap-3 font-heading font-bold text-lg tracking-tight">
+        <img src="../file/assets/Images/logo.jpg" alt="Logo KN" class="w-8 h-8 shrink-0">
+        <p>KN</p>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="flex items-center gap-7">
+          <li>
+            <a href="../file/gioithieu.html" class="text-sm font-medium text-muted hover:text-primary transition-colors py-1">Giới thiệu</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="py-12 pb-16 flex-1">
+    <div class="max-w-4xl mx-auto px-6">
+      <article class="max-w-3xl mx-auto bg-surface border border-border rounded-xl p-7 md:px-11 md:py-10">
+        <a href="../file/index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-primary hover:bg-primary-soft px-3.5 py-2 -ml-3.5 mb-6 rounded-md transition-colors">
+          ← Quay lại danh sách
+        </a>
+        <header class="pb-6 mb-7 border-b border-border">
+          <div class="flex flex-wrap items-center gap-3 text-xs text-muted">
+            <p class="font-semibold text-primary-hover bg-primary-soft px-2.5 py-0.5 rounded-full">Công nghệ</p>
+            <p>08/12/2026</p>
+            <p class="text-border">•</p>
+            <p>4 phút đọc</p>
+          </div>
+          <h1 class="font-heading text-2xl md:text-3xl font-bold leading-snug tracking-tight mt-3.5">
+            Vì sao giao diện tối giản luôn mang lại trải nghiệm đọc tốt hơn?
+          </h1>
+          <p class="text-base md:text-lg text-muted leading-relaxed mt-3">
+            Khi loại bỏ những thành phần trang trí thừa thãi, người đọc sẽ dễ dàng tập trung trọn vẹn vào câu chữ và thông điệp cốt lõi.
+          </p>
+        </header>
+        <div class="text-base space-y-5 leading-relaxed">
+          <p>
+            Trong thời đại mà mọi trang web đều cố gắng thu hút sự chú ý bằng hiệu ứng chuyển động liên tục,
+            cửa sổ bật lên hay hàng loạt thông báo, một trang web tối giản lại tạo ra cảm giác dễ thở hiếm có.
+          </p>
+          <h2 class="font-heading text-xl font-bold pt-2 pb-2 border-b border-border-soft">
+            Khoảng trắng không phải là khoảng trống bị bỏ phí
+          </h2>
+          <p>
+            Nhiều người mới thiết kế thường lo lắng khi thấy màn hình còn nhiều khoảng trắng. Thực chất,
+            khoảng trắng (whitespace) chính là nhịp nghỉ cho đôi mắt. Nó giúp phân tách các khối thông tin
+            một cách tự nhiên mà không cần quá nhiều đường viền hay khung hộp nặng nề.
+          </p>
+          <blockquote class="border-l-4 border-primary pl-4 my-6 text-muted italic">
+            "Sự hoàn hảo không đạt được khi không còn gì để thêm vào, mà là khi không còn gì có thể bỏ đi."
+          </blockquote>
+          <h2 class="font-heading text-xl font-bold pt-2 pb-2 border-b border-border-soft">
+            Ba nguyên tắc nhỏ cho một trang blog dễ đọc
+          </h2>
+          <ul class="list-disc pl-5 space-y-2.5">
+            <li>
+              <b>Độ rộng dòng chữ vừa phải:</b> Giữ nội dung bài viết trong khoảng 65–75 ký tự mỗi dòng
+              (tương đương 720px–780px) để mắt không bị mỏi khi chuyển dòng.
+            </li>
+            <li>
+              <b>Độ tương phản rõ ràng:</b> Chữ xám than trên nền trắng tinh hoặc trắng ngà luôn dịu mắt hơn
+              màu đen tuyệt đối.
+            </li>
+            <li>
+              <b>Một điểm nhấn duy nhất:</b> Chọn một màu nhấn chủ đạo (như Đỏ Ruby) cho các nút hành động
+              và liên kết quan trọng.
+            </li>
+          </ul>
+          <p>
+            Khi giao diện lùi lại phía sau, nội dung mới thực sự bước lên phía trước. Đó cũng là lý do mình chọn
+            phong cách tối giản cho trang blog cá nhân này — để mỗi lần ghé thăm đều là một khoảng lặng nhẹ nhàng.
+          </p>
+        </div>
+        <aside class="mt-10 p-5 md:px-6 bg-bg border border-border rounded-xl flex items-center gap-4">
+          <div class="w-11 h-11 rounded-full bg-primary text-surface font-heading font-bold text-sm inline-flex items-center justify-center shrink-0">
+            KN
+          </div>
+          <div>
+            <p class="font-heading text-sm font-bold">KN</p>
+            <p class="text-sm text-muted mt-0.5">Lập trình viên Frontend &amp; người viết về thiết kế tối giản, học tập và cuộc sống.</p>
+          </div>
+        </aside>
+        <div class="mt-8 pt-6 border-t border-border">
+          <a href="../file/index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-muted hover:text-primary hover:bg-primary-soft px-3.5 py-2 -ml-3.5 rounded-md transition-colors">
+            ← Quay lại danh sách bài viết
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer id="contact" class="bg-bg border-y-2 border-primary py-9">
+    <div class="max-w-4xl mx-auto px-6 flex flex-wrap items-center justify-between gap-5">
+      <p class="text-sm text-muted">© 2026 KN. Thiết kế tối giản cho trải nghiệm đọc.</p>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="mailto:hello@knblog.vn" class="text-sm font-medium text-muted hover:text-primary transition-colors">hello@knblog.vn</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-muted hover:text-primary transition-colors">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-muted hover:text-primary transition-colors">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
